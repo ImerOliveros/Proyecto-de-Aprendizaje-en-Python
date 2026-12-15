@@ -1,0 +1,12 @@
+{
+"type": "FeatureCollection",
+"name": "colonias",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "colonia": "Terrazas del Valle", "poblacion": 30000, "longitud": -116.86, "latitud": 32.44 }, "geometry": { "type": "Point", "coordinates": [ -116.86, 32.44 ] } },
+{ "type": "Feature", "properties": { "colonia": "El mariano", "poblacion": 25000, "longitud": -116.92, "latitud": 32.49 }, "geometry": { "type": "Point", "coordinates": [ -116.92, 32.49 ] } },
+{ "type": "Feature", "properties": { "colonia": "Lomas del Valle", "poblacion": 50000, "longitud": -116.88, "latitud": 32.46 }, "geometry": { "type": "Point", "coordinates": [ -116.88, 32.46 ] } },
+{ "type": "Feature", "properties": { "colonia": "Villa Fontana", "poblacion": 5000, "longitud": -116.84, "latitud": 32.48 }, "geometry": { "type": "Point", "coordinates": [ -116.84, 32.48 ] } },
+{ "type": "Feature", "properties": { "colonia": "Zona Rio", "poblacion": 10000, "longitud": -117.01, "latitud": 32.52 }, "geometry": { "type": "Point", "coordinates": [ -117.01, 32.52 ] } }
+]
+}
